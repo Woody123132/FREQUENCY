@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="page-type" content="product"><meta name="site-kind" content="tech">
+<title>FREQUENCY F01: беспроводные наушники</title>
+<meta name="description" content="Исследуйте концепт полноразмерных наушников F01. Разберите чашку на слои, рассмотрите материалы и подберите отделку.">
+<meta name="theme-color" content="#f3f7fb"><meta property="og:type" content="website"><meta property="og:title" content="FREQUENCY F01: Feel every frequency.">
+<meta property="og:description" content="Интерактивный концепт беспроводных наушников от HALO Studio."><meta property="og:image" content="./share.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/oswald.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="./media/hero-cutout.webp" as="image" imagesrcset="./media/small/hero-cutout.webp 640w, ./media/hero-cutout.webp 1254w" imagesizes="(max-width: 699px) 90vw, 52vw">
+<link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./lab.css"><link rel="stylesheet" href="./glass.css"><link rel="stylesheet" href="./story.css">
+<script defer src="./vendor/gsap.min.js"></script><script defer src="./vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="./app.js"></script><script defer src="./lab.js"></script>
+</head>
+<body>
+<svg class="fq-filter-definitions" aria-hidden="true" focusable="false" width="0" height="0">
+ <filter id="fq-liquid-glass" x="-14%" y="-14%" width="128%" height="128%" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+  <feImage href="./media/glass-refraction.png" x="0" y="0" width="1" height="1" preserveAspectRatio="none" result="lens-map"/>
+  <feGaussianBlur in="SourceGraphic" stdDeviation=".006" result="glass-source"/>
+  <feDisplacementMap in="glass-source" in2="lens-map" scale=".105" xChannelSelector="R" yChannelSelector="G"/>
+ </filter>
+</svg>
+<header class="nav site-header">
+ <div class="wrap header-inner">
+  <a class="skip-link" href="#main">К содержанию</a>
+  <a class="brand" href="#main" aria-label="FREQUENCY, к началу"><span class="brand-mark" aria-hidden="true"></span>FREQUENCY</a>
+  <nav id="navigation" aria-label="Основная навигация"><a href="#overview">Обзор</a><a href="#engineering">Конструкция</a><a href="#specs">Характеристики</a></nav>
+  <a class="nav-cta btn glass-button" href="#finishes">Собрать F01</a>
+  <button class="menu-key glass-button" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+ </div>
+</header>
+<main id="main" tabindex="-1">
+ <div id="f01-story" class="product-story">
+  <div class="story-stage">
+   <div class="story-light" aria-hidden="true"></div>
+   <div class="story-mountains" aria-hidden="true"></div>
+   <canvas class="story-model" hidden aria-hidden="true"></canvas>
+ <section id="hero" class="hero hero--product" aria-labelledby="headline">
+  <div class="wrap hero-frame">
+   <div class="hero-text">
+   <div class="hero__head hero-copy">
+    
+    <h1 id="headline" lang="en">Feel every<br>frequency.</h1>
+    <div class="hero-actions btn-row"><a class="btn glass-button" href="#overview">Изучить F01 <span aria-hidden="true">↓</span></a><a class="btn glass-button glass-secondary" href="#engineering">Анатомия чашки</a></div>
+   </div>
+   <div class="hero__stage hero-art"><img width="1200" height="1200" fetchpriority="high" sizes="(max-width: 699px) 90vw, 52vw" srcset="./media/small/hero-cutout.webp 640w, ./media/hero-cutout.webp 1254w" src="./media/hero-cutout.webp" alt="F01 в отделке Titanium Silver, чёрные амбушюры и алюминиевые чашки"></div>
+   </div>
+   <div class="hero-foot"><span class="micro finish-label">Titanium Silver</span><a class="scroll-link micro" href="#overview">К обзору</a></div>
+  </div>
+ </section>
+ <section class="story-overview" aria-labelledby="overview-title">
+   <span id="overview" class="story-stop"></span>
+   <div class="story-chapters">
+    <article class="story-chapter">
+     <span id="f01-form" class="story-stop" aria-hidden="true"></span>
+     <div class="wrap story-frame">
+      <div class="story-copy">
+       <p class="story-index">FREQUENCY / F01</p>
+       <h2 id="overview-title">Форма F01</h2>
+       <p>Закрытые чашки охватывают уши. Мягкие амбушюры плотно прилегают к голове.</p>
+      </div>
+      <div class="story-still story-still--form"><img loading="lazy" decoding="async" width="1254" height="1254" src="./media/hero-cutout.webp" srcset="./media/small/hero-cutout.webp 640w, ./media/hero-cutout.webp 1254w" sizes="(max-width: 720px) 90vw, 55vw" alt="Наушники FREQUENCY F01 в отделке Titanium Silver"></div>
+     </div>
+    </article>
+    <article class="story-chapter">
+     <span id="f01-mount" class="story-stop" aria-hidden="true"></span>
+     <div class="wrap story-frame">
+      <div class="story-copy">
+       <p class="story-index">Подвес</p>
+       <h3>Один изгиб</h3>
+       <p>Изогнутая металлическая скоба соединяет мягкое оголовье с чашкой в одной точке.</p>
+      </div>
+      <div class="story-still story-still--mount"><img loading="lazy" decoding="async" width="1254" height="1254" src="./media/hero-cutout.webp" srcset="./media/small/hero-cutout.webp 640w, ./media/hero-cutout.webp 1254w" sizes="(max-width: 720px) 90vw, 55vw" alt="Изогнутый металлический подвес между оголовьем и чашкой"></div>
+     </div>
+    </article>
+    <article class="story-chapter">
+     <span id="f01-driver" class="story-stop" aria-hidden="true"></span>
+     <div class="wrap story-frame">
+      <div class="story-copy">
+       <p class="story-index">Динамический излучатель</p>
+       <h3>40 <span>мм</span></h3>
+       <p>Проектный диаметр динамика F01. Излучатель расположен внутри алюминиевой чашки.</p>
+      </div>
+      <div class="story-still story-still--driver"><img loading="lazy" decoding="async" width="1000" height="1000" src="./media/metal.webp" srcset="./media/small/metal.webp 640w, ./media/metal.webp 1000w" sizes="(max-width: 720px) 90vw, 55vw" alt="Алюминиевая чашка F01 крупным планом"></div>
+     </div>
+    </article>
+   </div>
+   <div class="wrap story-controls">
+    <nav class="story-nav" aria-label="Главы обзора F01">
+     <a class="glass-button" href="#f01-form" aria-current="step">Форма</a>
+     <a class="glass-button" href="#f01-mount">Подвес</a>
+     <a class="glass-button" href="#f01-driver">Излучатель</a>
+    </nav>
+    <a class="story-next glass-button" href="#engineering">К анатомии <span aria-hidden="true">↓</span></a>
+   </div>
+ </section>
+  </div>
+ </div>
+ <section class="fq-engineering" id="engineering" aria-labelledby="engineering-title">
+  <div class="engineering-screen">
+   <div class="wrap fq-engineering-wrap">
+    <div class="engineering-title">
+     <h2 id="engineering-title">Анатомия чашки</h2>
+     <p class="fq-intro">Выберите деталь, чтобы узнать, как устроена чашка F01.</p>
+    </div>
+    <div class="fq-engineering-grid">
+     <div class="fq-explosion" id="f01-viewport" data-component="pad" role="img" aria-label="Пространственная модель беспроводных наушников F01.">
+      <img class="fq-model-poster" src="./media/hero-cutout.webp" srcset="./media/small/hero-cutout.webp 640w, ./media/hero-cutout.webp 1254w" sizes="(max-width: 720px) 90vw, 55vw" width="1254" height="1254" loading="lazy" decoding="async" alt="">
+      <canvas class="fq-model-canvas" hidden aria-hidden="true"></canvas>
+     </div>
+     <div class="fq-viewing-controls" hidden>
+      <div class="fq-model-actions" role="group" aria-label="Управление ракурсом F01">
+      <button type="button" class="fq-turn glass-button" data-view-direction="-1,0" aria-label="Повернуть влево"><span aria-hidden="true"></span></button>
+      <button type="button" class="fq-turn glass-button" data-view-direction="0,-1" aria-label="Наклонить вверх"><span aria-hidden="true"></span></button>
+      <button type="button" class="fq-turn fq-view-reset glass-button" data-view-reset aria-label="Вернуть исходный ракурс" aria-disabled="true"><span aria-hidden="true"></span></button>
+      <button type="button" class="fq-turn glass-button" data-view-direction="0,1" aria-label="Наклонить вниз"><span aria-hidden="true"></span></button>
+      <button type="button" class="fq-turn glass-button" data-view-direction="1,0" aria-label="Повернуть вправо"><span aria-hidden="true"></span></button>
+      </div>
+      <div class="fq-model-actions" role="group" aria-label="Приближение и разбор">
+       <button type="button" class="fq-turn glass-button" data-view-zoom="-1" aria-label="Уменьшить" aria-disabled="true">−</button>
+       <button type="button" class="fq-turn glass-button" data-view-zoom="1" aria-label="Приблизить">+</button>
+       <button type="button" class="fq-turn fq-model-mode glass-button" aria-controls="f01-viewport" aria-expanded="false">Разобрать чашку</button>
+      </div>
+     </div>
+    </div>
+    <div class="fq-parts">
+     <fieldset class="fq-part-picker">
+      <legend class="fq-sr">Деталь наушников</legend>
+      <label><input type="radio" name="fq-layer" value="pad" checked><span class="glass-button">Амбушюра</span></label>
+      <label><input type="radio" name="fq-layer" value="driver"><span class="glass-button">Динамик</span></label>
+      <label><input type="radio" name="fq-layer" value="board"><span class="glass-button">Плата</span></label>
+      <label><input type="radio" name="fq-layer" value="shell"><span class="glass-button">Корпус</span></label>
+     </fieldset>
+     <p class="fq-detail" id="fq-layer-detail" aria-live="polite">Мягкое кольцо повторяет контур вокруг уха. Плотная посадка приглушает внешние звуки.</p>
+    </div>
+   </div>
+  </div>
+ </section>
+ <section class="chapter craft" id="materials" aria-labelledby="materials-title"><div class="wrap split">
+  <div class="column"><h2 id="materials-title">Из чего сделаны F01</h2><p class="body-copy" id="material-info" aria-live="polite">Радиальный рисунок шлифовки расходится от центра чашки. Свет скользит по нему, когда вы поворачиваете голову.</p>
+   <div class="choices material-choices" role="group" aria-label="Материал в крупном плане"><button class="glass-button" data-material="metal" aria-pressed="true">Алюминий</button><button class="glass-button" data-material="weave" aria-pressed="false">Ткань</button><button class="glass-button" data-material="leather" aria-pressed="false">Кожа</button></div></div>
+  <div class="macro-frame"><img id="material-image" loading="lazy" decoding="async" width="1100" height="900" sizes="100vw" srcset="./media/small/metal.webp 640w, ./media/metal.webp 1000w" src="./media/metal.webp" alt="Макросъёмка шлифованного алюминия"></div>
+ </div></section>
+ <section id="finishes" class="chapter finishes" data-colour="titanium" aria-labelledby="finishes-title"><div class="wrap split">
+  <div class="column"><h2 id="finishes-title">Три отделки</h2><p id="finish-name" lang="en" aria-live="polite">Titanium Silver</p>
+   <div class="swatches" role="group" aria-label="Цвет наушников">
+    <button class="glass-button" data-finish="obsidian" aria-label="Obsidian Black" aria-pressed="false"><i></i></button>
+    <button class="glass-button" data-finish="titanium" aria-label="Titanium Silver" aria-pressed="true"><i></i></button>
+    <button class="glass-button" data-finish="arctic" aria-label="Arctic White" aria-pressed="false"><i></i></button>
+   </div><button class="btn glass-button" data-order>Демо-предзаказ</button></div>
+  <div class="finish-art"><img id="finish-image" loading="lazy" width="1000" height="1000" sizes="(max-width: 699px) 90vw, 52vw" srcset="./media/small/titanium.webp 640w, ./media/titanium.webp 960w" src="./media/titanium.webp" alt="F01 в серебристой отделке Titanium Silver"></div>
+ </div></section>
+ <section id="specs" class="chapter specs" aria-labelledby="specs-title">
+  <div class="wrap specs-wrap">
+   <header class="specs-head">
+    <h2 id="specs-title">Характеристики</h2>
+    <p>Проектные параметры концепта F01. Числа описывают замысел модели и требуют проверки на прототипе.</p>
+   </header>
+   <div class="spec-stage">
+    <figure class="spec-instrument">
+     <img class="driver-drawing" src="./media/driver.svg" width="360" height="184" loading="lazy" alt="Чертёж излучателя диаметром 40 мм. Вид спереди и в разрезе.">
+    </figure>
+    <div class="spec-list" aria-label="Параметры наушников">
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Излучатель</span><strong data-assumed>40 мм</strong></summary>
+      <div class="spec-reveal"><p>Динамический излучатель с мембраной и звуковой катушкой.</p></div>
+     </details>
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Целевая масса</span><strong data-assumed>280 г</strong></summary>
+      <div class="spec-reveal"><p>Проектный вес пары в сборе.</p></div>
+     </details>
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Подключение</span><strong>Bluetooth / USB-C</strong></summary>
+      <div class="spec-reveal"><p>В проекте предусмотрены Bluetooth и разъём USB-C.</p></div>
+     </details>
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Акустический режим</span><strong>Активное шумоподавление</strong></summary>
+      <div class="spec-reveal"><p>Микрофоны улавливают внешний шум, а процессор формирует встречный звуковой сигнал.</p></div>
+     </details>
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Тип конструкции</span><strong>Полноразмерные, закрытые</strong></summary>
+      <div class="spec-reveal"><p>Амбушюра огибает ухо, а закрытая чашка прикрывает излучатель снаружи.</p></div>
+     </details>
+     <details class="spec-cell glass-button" name="f01-specs">
+      <summary><span>Отделка чашек</span><strong>Анодированный алюминий</strong></summary>
+      <div class="spec-reveal"><p>Металлический корпус можно рассмотреть в главе «Из чего сделаны F01».</p></div>
+     </details>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+<footer id="preorder" class="footer closing final ground-inverse" aria-labelledby="final-title"><figure class="final-visual" aria-hidden="true"><picture class="final-photo"><source media="(max-aspect-ratio: 4/5)" srcset="./media/final-portrait.webp"><source media="(max-aspect-ratio: 19/10)" srcset="./media/final-landscape.webp"><img src="./media/final.webp" width="1720" height="739" loading="lazy" decoding="async" alt=""></picture></figure><div class="wrap final-inner"><div class="closing-copy"><h2 id="final-title">Ваша пара</h2><p>Откройте демо-предзаказ в выбранной отделке. Карточку конфигурации можно сохранить себе.</p><button class="btn glass-button" data-order>Демо-предзаказ</button></div><div class="final-legal"><a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span>FREQUENCY</a><small>Портфолио-концепт и визуализации HALO Studio</small><a class="text-link" href="#main">Наверх</a></div></div></footer>
+<dialog id="order" aria-labelledby="order-title"><div class="order-head"><span class="micro">FREQUENCY / F01</span><button type="button" class="dialog-close glass-button" aria-label="Закрыть">×</button></div><h2 id="order-title">Демо-предзаказ</h2><p class="order-finish"></p><p id="order-note">Сохраните выбранную отделку в карточке F01. Это демонстрация для портфолио, без оплаты и передачи данных.</p><button class="btn glass-button" id="confirm-order">Сохранить карточку</button><p class="order-status" role="status"></p></dialog>
+</body></html>
