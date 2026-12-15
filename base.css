@@ -1,0 +1,17 @@
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip;margin:0}
+html{scroll-behavior:smooth;scroll-padding-block-start:var(--nav-height)}
+html:focus-within{scroll-behavior:auto}
+body{background:var(--color-deep);color:var(--color-ink);font:400 var(--type-copy)/1.48 var(--font-body);scrollbar-color:var(--color-rule) var(--color-deep);caret-color:var(--color-signal)}
+::selection{color:var(--color-on-signal);background:var(--color-signal)}
+a{color:inherit}
+button,input{font:inherit}
+small,.micro{font-size:var(--type-control)}
+button:not(:disabled),label:has(input){cursor:pointer}
+img{display:block;max-width:100%}
+h1,h2{min-width:0;overflow-wrap:break-word;text-wrap:balance;font:550 clamp(2.65rem,6.6vw,7rem)/.98 var(--font-display);letter-spacing:-.025em;margin:0}
+p{margin:1rem 0}
+.wrap{width:min(var(--container),100% - var(--gutter)*2);margin-inline:auto}
+:focus-visible{outline:2px solid var(--color-focus);outline-offset:4px}
+.finishes,.fq-engineering{--color-focus:var(--color-dark-focus)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

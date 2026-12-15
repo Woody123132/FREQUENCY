@@ -1,0 +1,240 @@
+.product-story {
+  --story-screen: calc(100svh - var(--nav-height));
+  --story-travel: 145svh;
+  --story-near: #d7e4f2;
+  --story-controls-height: 60px;
+  --hero-flight-x: 3vw;
+  --hero-flight-y: 1svh;
+  color: var(--color-ink);
+  background: var(--color-deep);
+}
+.story-stage { position: relative; isolation: isolate; overflow: clip; }
+.story-light, .story-mountains, .story-model { display: none; }
+.story-overview { position: relative; }
+.story-chapter { position: relative; }
+.story-chapter:nth-child(2) { background: #e8f0f8; }
+.story-frame {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+  align-items: center;
+  min-height: min(660px, var(--story-screen));
+}
+.story-copy { padding-block: 2rem; }
+.story-index {
+  margin: 0 0 1.1rem;
+  padding-left: 1.65rem;
+  position: relative;
+  color: var(--color-muted);
+  font-size: var(--type-control);
+  font-weight: 650;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+}
+.story-index::before {
+  content: "";
+  width: .95rem;
+  height: 1px;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  background: currentColor;
+}
+.story-copy :is(h2,h3) {
+  max-width: 9ch;
+  margin: 0;
+  font: 550 clamp(3.8rem, 8.6vw, 8rem)/.98 var(--font-display);
+  letter-spacing: -.038em;
+  text-wrap: initial;
+}
+.story-copy h3 span { font-size: .57em; letter-spacing: -.040em; }
+@media (min-width: 721px) {
+  .story-chapter:nth-child(2) h3 { font-size: clamp(3.35rem, 7.3vw, 7rem); }
+}
+.story-copy p:last-child { max-width: 30ch; margin: 1.15rem 0 0; color: var(--color-muted); }
+.story-still {
+  position: relative;
+  height: min(58svh, 560px);
+  width: 100%;
+  overflow: clip;
+  mask-image: radial-gradient(ellipse 52% 56%, #000 62%, transparent 98%);
+}
+.story-still img { width: 100%; height: 100%; object-fit: contain; }
+.story-still--form { mask-image: none; }
+.story-still--mount img { transform: scale(1.63) translate(-9%, 13%); }
+.story-still--driver img { object-fit: cover; object-position: 55% 40%; }
+.story-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(.8rem, 3.25vw, 3rem);
+  min-width: 0;
+  border-top: 1px solid var(--color-rule);
+}
+.story-nav { display: none; }
+.story-next, .story-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  gap: .44rem;
+  text-decoration: none;
+}
+.story-next { white-space: nowrap; }
+.story-next:hover, .story-nav a:hover { text-decoration: underline; text-underline-offset: .26em; }
+.story-next span { transition: transform 190ms ease; }
+.story-next:hover span { transform: translateY(3px); }
+.story-stop { position: absolute; inset: 0 auto auto 0; }
+
+.is-scroll-story { min-height: calc(var(--story-screen) + var(--story-travel)); }
+.is-scroll-story .story-stage {
+  position: sticky;
+  top: var(--nav-height);
+  height: var(--story-screen);
+  background: radial-gradient(ellipse at 70% 34%, #f9fcff 0%, transparent 60%), var(--color-deep);
+}
+.is-scroll-story :is(.hero, .story-overview, .story-chapters, .story-chapter) {
+  position: absolute;
+  inset: 0;
+  background: transparent;
+  pointer-events: none;
+}
+.is-scroll-story .hero { isolation: auto; min-height: 0; }
+.is-scroll-story .hero-frame { height: 100%; }
+.is-scroll-story .story-mountains {
+  display: block;
+  position: absolute;
+  inset: 0;
+  opacity: var(--story-alpine, 1);
+  pointer-events: none;
+}
+.is-scroll-story .hero-copy {
+  position: relative;
+  z-index: 3;
+  opacity: var(--hero-opacity, 1);
+  transform: translateY(var(--hero-y, 0px));
+}
+.is-scroll-story .hero-art {
+  opacity: var(--hero-opacity, 1);
+  translate: calc(var(--hero-flight-x) * var(--hero-flight-left, 1))
+    calc(var(--hero-flight-y) * var(--hero-flight-left, 1));
+  scale: var(--hero-image-scale, .45);
+  animation: none;
+}
+.is-scroll-story .hero-art img { transform: none; }
+.is-scroll-story .hero-foot {
+  position: relative;
+  z-index: 4;
+  opacity: var(--hero-foot-opacity, 1);
+}
+.is-scroll-story :is(.hero-copy, .hero-foot, .story-controls):not([inert]) { pointer-events: auto; }
+.is-scroll-story .story-frame { min-height: 0; height: calc(100% - var(--story-controls-height)); }
+.is-scroll-story .story-copy {
+  z-index: 3;
+  position: relative;
+  opacity: var(--shot-opacity, 0);
+  transform: translateY(var(--shot-y, 0px));
+  pointer-events: none;
+}
+.is-scroll-story .story-copy.is-current { pointer-events: auto; }
+.is-scroll-story .story-still {
+  height: min(78%, 690px);
+  opacity: var(--shot-opacity, 0);
+  transform: translateY(var(--shot-y, 0px));
+}
+.is-scroll-story .story-light {
+  display: block;
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, var(--story-near), transparent 82%),
+    radial-gradient(ellipse at 74% 44%, #fff, transparent 53%);
+  opacity: var(--story-tone, 0);
+  pointer-events: none;
+}
+.story-model {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  width: 100%;
+  height: calc(100% - 56px);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity .32s ease;
+}
+.is-scroll-story .story-model:not([hidden]) { display: block; }
+.is-scroll-story.has-story-model .story-model { opacity: 1; }
+.is-scroll-story.has-story-model :is(.story-still, .hero-art) { animation: story-model-ready .32s ease forwards; }
+@keyframes story-model-ready { to { opacity: 0; } }
+.is-scroll-story .story-controls {
+  position: absolute;
+  z-index: 4;
+  inset: auto 0 0;
+  justify-content: space-between;
+  opacity: var(--story-controls-opacity, 0);
+  pointer-events: none;
+  padding-block: .3rem;
+}
+.is-scroll-story .story-nav {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, max-content);
+  align-items: center;
+  gap: .45rem;
+}
+.story-nav::before {
+  content: "";
+  position: absolute;
+  top: -.35rem;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--color-signal);
+  transform: scaleX(var(--story-progress, 0));
+  transform-origin: left center;
+}
+.story-nav a, .story-next { padding-inline: .85rem; font-size: var(--type-control); }
+.story-nav a[aria-current] { color: var(--color-ink); font-weight: 650; }
+.is-scroll-story .story-stop { display: none; }
+.story-anchor {
+  position: absolute;
+  top: calc(var(--story-travel) * var(--chapter));
+  left: 0;
+}
+.is-scroll-story { position: relative; }
+
+@media (max-width: 720px) {
+  .product-story { --hero-flight-x: 2vw; --hero-flight-y: 0px; }
+  .story-frame { grid-template-columns: 1fr; min-height: 0; }
+  .story-copy { grid-area: 2 / 1; padding-block: 0 2.4rem; }
+  .story-copy :is(h2,h3) { font-size: clamp(3.15rem, 12vw, 5rem); max-width: 100%; }
+  .story-index { margin-bottom: .65rem; }
+  .story-copy p:last-child { margin-top: .75rem; }
+  .story-still { grid-area: 1 / 1; height: min(44svh, 410px); }
+  .is-scroll-story .story-frame {
+    grid-template-rows: 1fr minmax(0, 33%);
+    align-items: start;
+  }
+  .is-scroll-story .story-copy { padding: .5rem 0 0; }
+  .is-scroll-story .story-still { height: 100%; min-height: 0; }
+  .story-model { mask-image: linear-gradient(#000 var(--story-mask-start, 100%), transparent var(--story-mask-end, 116%)); }
+  .is-scroll-story .story-nav { gap: .24rem; }
+  .story-nav a, .story-next { min-height: 44px; padding-inline: .52rem; }
+}
+@media (max-width: 460px) {
+  .product-story { --story-controls-height: 122px; }
+  .is-scroll-story .story-controls { display: grid; grid-template-columns: minmax(0,1fr); gap: .25rem; }
+  .is-scroll-story .story-nav { grid-template-columns: repeat(2,minmax(0,1fr)) minmax(0,1.22fr); }
+  .story-nav a { justify-content: center; padding-inline: .30rem; }
+  .story-next { justify-self: end; }
+  .is-scroll-story .story-frame { grid-template-rows: minmax(0,1fr) auto; }
+  .is-scroll-story .story-copy { padding: .3rem 0 .5rem; }
+}
+@media (max-width: 360px) {
+  .story-model {
+    --narrow-mask-offset: calc(10% * (1 - var(--hero-flight-left, 1)));
+    mask-image: linear-gradient(#000 calc(var(--story-mask-start, 100%) - var(--narrow-mask-offset)),
+      transparent calc(var(--story-mask-end, 116%) - var(--narrow-mask-offset)));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .story-stage { overflow: visible; }
+}

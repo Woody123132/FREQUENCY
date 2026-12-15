@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  --color-header:#f7fbffeb;
+  --color-hero-ground:#e6eff9;
+  --color-deep:#f3f7fb;
+  --color-beam:#f2f8fdd0;
+  --color-ink:#13283c;
+  --color-muted:#3f556a;
+  --color-rule:#526e8b54;
+  --color-shadow:#233c5632;
+  --color-scrim:#f3f7fbd9;
+  --color-signal:#173d5e;
+  --color-signal-hover:#23577e;
+  --color-on-signal:#f8fbff;
+  --color-focus:#075e96;
+  --color-disabled:#dae5f0;
+  --color-dark-focus:#075e96;
+  --color-stage:#e4edf7;
+  --color-stage-line:#8198ae8a;
+  --color-dark-ink:#162c43;
+  --color-dark-rule:#637b93;
+  --color-titanium:#e6edf5;
+  --color-obsidian:#cddce9;
+  --color-arctic:#f8fbff;
+  --color-swatch-black:#27313d;
+  --color-swatch-silver:#8d9ba8;
+  --color-swatch-white:#fafcff;
+  --color-mask:#14202c;
+  --color-snow:#f7fbff;
+  --color-snow-soft:#f7fbffb3;
+  --color-photo-wash:#e5eff970;
+  --color-lens-highlight:#ffffffec;
+  --color-lens-middle:#edf7ff8c;
+  --color-lens-cold:#bed3e986;
+  --color-lens-rim:#ffffffc9;
+  --color-lens-outline:#627e9d8a;
+  --color-lens-active:#446d9299;
+  --color-lens-glint:#ffffffeb;
+  --color-dialog-backdrop:#12263e65;
+  --mountain-scene:url("./media/alpine-ridge.webp");
+  --font-display:Oswald,"Arial Narrow",sans-serif;
+  --font-body:"Golos Text",Arial,sans-serif;
+  --type-copy:clamp(1.1875rem,1.08rem + .48vw,1.45rem);
+  --type-control:clamp(1rem,.94rem + .30vw,1.18rem);
+  --gutter:clamp(1rem,4.4%,5.5rem);
+  --container:88rem;
+  --column-gap:clamp(1rem,2.2vw,2rem);
+  --nav-height:68px;
+}
+@font-face{font-family:Oswald;src:url("./fonts/oswald.ttf") format("truetype");font-weight:200 700;font-display:swap}
+@font-face{font-family:"Golos Text";src:url("./fonts/golos.ttf") format("truetype");font-weight:400 900;font-display:swap}
+@media(max-width:720px){:root{--nav-height:59px;--mountain-scene:url("./media/small/alpine-ridge.webp")}}

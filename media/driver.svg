@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="184" viewBox="0 0 360 184" fill="none">
+  <title>Эскиз динамического излучателя F01</title>
+  <g stroke="#65685f" stroke-width="1.2">
+    <circle cx="76" cy="79" r="52"/><circle cx="76" cy="79" r="47"/>
+    <circle cx="76" cy="79" r="39"/><circle cx="76" cy="79" r="24"/>
+    <circle cx="76" cy="79" r="19"/><circle cx="76" cy="79" r="13"/>
+    <path d="M7 79h138M76 12v135" stroke-dasharray="6 4" opacity=".58"/>
+    <path d="M193 65h10l4 4 22 3 19-9 5-5h11l5 5 19 9 22-3 4-4h10v9h-13l-23 4-20-9h-18l-20 9-24-4h-12z"/>
+    <path d="M201 75l10 13 27 9v9h39v-9l29-10 9-12m-76 21h38m-28 1V78h17v19"/>
+    <path d="M183 79h151m-76-39v79" stroke-dasharray="6 4" opacity=".58"/>
+  </g>
+  <g stroke="#a84322" stroke-width="1" fill="none">
+    <path d="M24 127v18m104-18v18M24 141h104m-104 0 5-2m-5 2 5 2m99-2-5-2m5 2-5 2"/>
+  </g>
+  <text x="76" y="176" text-anchor="middle" fill="#844224" font-family="monospace" font-size="26">Ø 40 мм</text>
+</svg>
